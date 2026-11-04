@@ -1,0 +1,6 @@
+# Compiled binary
+task-tracker
+main
+
+# Task data
+tasks.json
